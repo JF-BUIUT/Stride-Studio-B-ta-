@@ -1,0 +1,10 @@
+{
+  "mcpServers": {
+    "stride": {
+      "command": "C:/path/to/Stride-Studio/.venv/Scripts/python.exe",
+      "args": [
+        "C:/path/to/Stride-Studio/stride_mcp.py"
+      ]
+    }
+  }
+}

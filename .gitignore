@@ -1,0 +1,14 @@
+exports/
+*.exe
+*.log
+*.o
+__pycache__/
+.bridge*/
+test.fbx
+blender.path
+language.txt
+.venv/
+FN_Mannequin.fbx
+FortnitePlayer.rig
+Animations/
+deps/w64devkit/
